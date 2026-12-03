@@ -1,0 +1,195 @@
+site_name: NestJS from Zero to Production
+site_description: A plain-English guide to TypeScript, Node.js and NestJS (unofficial).
+site_author: Hamed Okhovvat
+site_url: https://ihamex.github.io/NestJS/
+docs_dir: docs
+
+theme:
+  name: material
+  language: en
+  logo: media/logo.svg
+  favicon: media/favicon.svg
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+  # NestJS palette, taken from the official NestJS documentation stylesheet.
+  # Dark:   primary #f23551, accent #e23770, background #080606
+  # Light:  primary #ea2845, accent #ea2868, background #fdfdfd
+  # Dark mode is the default. Neither palette has a media query, so the first
+  # entry always applies on a first visit and the toggle switches between the
+  # two afterward. "primary: custom" tells Material not to apply one of its own
+  # colors; the real values live in docs/media/custom.css.
+  palette:
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+  icon:
+    admonition:
+      note: octicons/tag-16
+      abstract: octicons/checklist-16
+      info: octicons/info-16
+      tip: octicons/light-bulb-16
+      success: octicons/check-16
+      question: octicons/question-16
+      warning: octicons/alert-16
+      failure: octicons/x-circle-16
+      danger: octicons/zap-16
+      bug: octicons/bug-16
+      example: octicons/beaker-16
+      quote: octicons/quote-16
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.select
+    - content.code.annotate
+    - content.tabs.link
+    - content.code.mermaid
+
+extra_css:
+  - media/custom.css
+
+extra_javascript:
+  - media/custom.js
+
+extra:
+  generator: false
+
+markdown_extensions:
+  - pymdownx.highlight:
+      linenums: true
+      linenums_style: pymdownx-inline
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - admonition
+  - pymdownx.details
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - md_in_html
+  - def_list
+  - footnotes
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - sane_lists
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+copyright: >-
+  © 2026 Hamed Okhovvat · MIT licence · Unofficial guide. Not affiliated with the NestJS project.
+
+nav:
+  - Home: index.md
+  - Start Here:
+      - Introduction: getting-started/introduction.md
+      - Backend Basics: getting-started/backend-development.md
+      - Environment Setup: getting-started/development-environment.md
+  - Language Foundations:
+      - JavaScript: javascript/fundamentals.md
+      - TypeScript: typescript/from-zero.md
+  - NestJS Fundamentals:
+      - NestJS Intro: nestjs/introduction.md
+      - Modules: nestjs/modules.md
+      - Controllers: nestjs/controllers.md
+      - Decorators: nestjs/decorators.md
+      - Providers and DI: nestjs/providers.md
+      - Request Lifecycle: nestjs/lifecycle.md
+      - Validation: nestjs/validation.md
+      - Requests and Responses: nestjs/requests-responses.md
+      - Error Handling: nestjs/error-handling.md
+      - Middleware: nestjs/middleware.md
+      - Pipes: nestjs/pipes.md
+      - Guards: nestjs/guards.md
+      - Interceptors: nestjs/interceptors.md
+      - Swagger and OpenAPI: nestjs/swagger.md
+  - Databases and Persistence:
+      - Databases: databases/database-fundamentals.md
+      - Prisma: databases/prisma.md
+      - TypeORM: databases/typeorm.md
+      - Advanced Databases: databases/advanced-database-engineering.md
+  - Authentication and Security:
+      - Authentication Basics: security/authentication-fundamentals.md
+      - Passport Auth: security/nestjs-authentication.md
+      - Authorization: security/authorization.md
+      - Security: security/application-security.md
+  - External Services and Infrastructure:
+      - Configuration: infrastructure/configuration.md
+      - HTTP Clients: infrastructure/http-clients.md
+      - Redis Caching: infrastructure/redis-caching.md
+      - RabbitMQ: messaging/rabbitmq.md
+      - Events: messaging/events.md
+      - Docker: infrastructure/docker.md
+      - Background Jobs: infrastructure/background-jobs.md
+  - Real-Time Communication:
+      - WebSockets: realtime/websockets.md
+      - Server-Sent Events: realtime/streaming.md
+      - File Uploads: realtime/file-uploads.md
+  - AI and Vector Search:
+      - AI Integration: ai/ai-integration.md
+      - Qdrant: ai/qdrant.md
+      - AI Backends: ai/ai-backends.md
+  - Testing and Quality:
+      - Testing Basics: testing/testing-fundamentals.md
+      - Jest Testing: testing/jest-nestjs.md
+      - Code Quality: testing/code-quality.md
+  - Architecture and Design:
+      - Architecture Basics: architecture/software-architecture.md
+      - Design Patterns: architecture/design-patterns.md
+      - Domain-Driven Design: architecture/domain-driven-design.md
+      - Advanced Architecture: architecture/advanced-architecture.md
+  - Advanced Engineering:
+      - Performance: advanced/performance.md
+      - Reliability: advanced/reliability.md
+      - Observability: advanced/observability.md
+      - Deployment: advanced/production-deployment.md
+      - Distributed Systems: advanced/distributed-systems.md
+      - Advanced TypeScript: advanced/advanced-typescript.md
+      - Recipes: advanced/recipes.md
+  - Capstone:
+      - Build the Capstone: capstone.md
+  - Reference Library:
+      - Glossary: glossary.md
+      - Troubleshooting: troubleshooting.md
+      - Companion Code: companion-code.md
+      - Decorator Reference: reference/decorators.md
+      - Package Reference: reference/packages.md
+      - CLI Reference: reference/cli.md
+  - Book Map: book-map.md
