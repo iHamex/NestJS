@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="A complete beginner-to-advanced guide to TypeScript, Node.js and NestJS backend engineering.">
+        <meta name="description" content="A plain-English guide to TypeScript, Node.js and NestJS (unofficial).">
       
       
         <meta name="author" content="Hamed Okhovvat">
@@ -26,7 +26,7 @@
     
     
       
-        <title>Security - The NestJS & TypeScript Book</title>
+        <title>Security - NestJS from Zero to Production</title>
       
     
     
@@ -135,7 +135,7 @@
 
 <header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../.." title="The NestJS &amp; TypeScript Book" class="md-header__button md-logo" aria-label="The NestJS & TypeScript Book" data-md-component="logo">
+    <a href="../.." title="NestJS from Zero to Production" class="md-header__button md-logo" aria-label="NestJS from Zero to Production" data-md-component="logo">
       
   <img src="../../media/logo.svg" alt="logo">
 
@@ -148,7 +148,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            The NestJS & TypeScript Book
+            NestJS from Zero to Production
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -503,7 +503,27 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../reference/decorators/" class="md-tabs__link">
+        <a href="../../capstone/" class="md-tabs__link">
+          
+  
+  
+  Capstone
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../glossary/" class="md-tabs__link">
           
   
   
@@ -556,12 +576,12 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../.." title="The NestJS &amp; TypeScript Book" class="md-nav__button md-logo" aria-label="The NestJS & TypeScript Book" data-md-component="logo">
+    <a href="../.." title="NestJS from Zero to Production" class="md-nav__button md-logo" aria-label="NestJS from Zero to Production" data-md-component="logo">
       
   <img src="../../media/logo.svg" alt="logo">
 
     </a>
-    The NestJS & TypeScript Book
+    NestJS from Zero to Production
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -1596,6 +1616,75 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#rotate-secrets-without-downtime" class="md-nav__link">
+    <span class="md-ellipsis">
+      Rotate secrets without downtime
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#check-the-software-supply-chain" class="md-nav__link">
+    <span class="md-ellipsis">
+      Check the software supply chain
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Check the software supply chain">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-commit-the-lockfile-and-install-from-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Commit the lockfile and install from it
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-audit-production-dependencies-in-ci" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Audit production dependencies in CI
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-let-a-bot-open-the-upgrade-pull-requests" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Let a bot open the upgrade pull requests
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-scan-the-image-you-deploy" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Scan the image you deploy
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#delete-personal-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      Delete personal data
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fail-safely-and-avoid-leaking-details" class="md-nav__link">
     <span class="md-ellipsis">
       Fail safely and avoid leaking details
@@ -1650,6 +1739,15 @@
   <a href="#production-checklist" class="md-nav__link">
     <span class="md-ellipsis">
       Production checklist
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-mistakes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Common mistakes
     </span>
   </a>
   
@@ -1869,6 +1967,29 @@
   
   <span class="md-ellipsis">
     Docker
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../infrastructure/background-jobs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Background Jobs
     
   </span>
   
@@ -2624,7 +2745,7 @@
   
   
   <span class="md-ellipsis">
-    Reference Library
+    Capstone
     
   </span>
   
@@ -2635,9 +2756,151 @@
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_13_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_13">
             <span class="md-nav__icon md-icon"></span>
+            Capstone
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../capstone/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Build the Capstone
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_14" >
+        
+          
+          <label class="md-nav__link" for="__nav_14" id="__nav_14_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Reference Library
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_14">
+            <span class="md-nav__icon md-icon"></span>
             Reference Library
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Glossary
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Troubleshooting
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../companion-code/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Companion Code
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -2869,6 +3132,75 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#rotate-secrets-without-downtime" class="md-nav__link">
+    <span class="md-ellipsis">
+      Rotate secrets without downtime
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#check-the-software-supply-chain" class="md-nav__link">
+    <span class="md-ellipsis">
+      Check the software supply chain
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Check the software supply chain">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-commit-the-lockfile-and-install-from-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Commit the lockfile and install from it
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-audit-production-dependencies-in-ci" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Audit production dependencies in CI
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-let-a-bot-open-the-upgrade-pull-requests" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Let a bot open the upgrade pull requests
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-scan-the-image-you-deploy" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Scan the image you deploy
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#delete-personal-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      Delete personal data
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fail-safely-and-avoid-leaking-details" class="md-nav__link">
     <span class="md-ellipsis">
       Fail safely and avoid leaking details
@@ -2929,6 +3261,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#common-mistakes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Common mistakes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#practice" class="md-nav__link">
     <span class="md-ellipsis">
       Practice
@@ -2973,7 +3314,7 @@
 
 <h1 id="security">Security<a class="headerlink" href="#security" title="Permanent link">&para;</a></h1>
 <p>Application security is the work of preventing unauthorized people from reading data, changing data or using a service in ways its owners did not intend. It is not one package or one guard. It is a set of small, testable decisions across request parsing, authentication, authorization, database access, configuration, error handling and operations.</p>
-<p>This chapter gives a practical map of those controls for a NestJS backend. It does not repeat the complete lessons owned by other chapters: DTO validation belongs to Chapter 12, middleware and adapter setup to Chapter 15, database query safety to Chapters 20 to 23, error contracts to Chapter 14, and production operations to Chapter 50.</p>
+<p>This chapter gives a practical map of those controls for a NestJS backend. It does not repeat the complete lessons owned by other chapters: DTO validation belongs to <a href="../../nestjs/validation/">Chapter 12</a>, middleware and adapter setup to <a href="../../nestjs/middleware/">Chapter 15</a>, database query safety to Chapters 20 to 23, error contracts to <a href="../../nestjs/error-handling/">Chapter 14</a>, and production operations to <a href="../../advanced/production-deployment/">Chapter 50</a>.</p>
 <h2 id="what-you-will-learn">What you will learn<a class="headerlink" href="#what-you-will-learn" title="Permanent link">&para;</a></h2>
 <ul>
 <li>How to reason about assets, attackers and trust boundaries</li>
@@ -2983,6 +3324,7 @@
 <li>How current NestJS CSRF protection, CORS and rate limiting fit together</li>
 <li>How to reduce injection, cross-site scripting, server-side request forgery and file risks</li>
 <li>How to log security events without recording credentials</li>
+<li>How to rotate secrets and check the software supply chain</li>
 <li>How to test failure paths and maintain a production security checklist</li>
 </ul>
 <h2 id="the-words-in-this-chapter">The words in this chapter<a class="headerlink" href="#the-words-in-this-chapter" title="Permanent link">&para;</a></h2>
@@ -3068,6 +3410,14 @@
 <tr>
 <td>Cryptography</td>
 <td>Hashing, encryption, random tokens and key storage</td>
+</tr>
+<tr>
+<td>Secrets</td>
+<td>Storage, rotation and revocation</td>
+</tr>
+<tr>
+<td>Supply chain</td>
+<td>Lockfiles, audit, signatures and image scanning</td>
 </tr>
 <tr>
 <td>Failure</td>
@@ -3188,7 +3538,7 @@
 <p>A session cookie should normally be <code>Secure</code>, <code>HttpOnly</code>, and set with an explicit <code>SameSite</code> policy. <code>SameSite</code> helps, but it is not a general replacement for a CSRF defense, especially when sibling subdomains are not equally trusted. Cookie and session details are covered in <a href="../nestjs-authentication/">Chapter 25</a>.</p>
 <h3 id="cors-is-not-authentication">CORS is not authentication<a class="headerlink" href="#cors-is-not-authentication" title="Permanent link">&para;</a></h3>
 <p><strong>Cross-origin resource sharing (CORS)</strong> tells browsers which web origins may read a response. It does not prevent a command-line client, bot or server from calling the API, and it does not check the user's permissions.</p>
-<p>Allow only the frontend origins the application serves. Be especially careful with credentials: reflecting any request origin while allowing credentials can let an attacker-controlled site make authenticated browser requests and read their responses. The Express and Fastify adapters have different default allowed-method lists, so configure the methods the API needs explicitly. Chapter 15 owns the Nest adapter-specific CORS setup; the <a href="https://docs.nestjs.com/security/cors">official CORS guide</a> documents exact options.</p>
+<p>Allow only the frontend origins the application serves. Be especially careful with credentials: reflecting any request origin while allowing credentials can let an attacker-controlled site make authenticated browser requests and read their responses. The Express and Fastify adapters have different default allowed-method lists, so configure the methods the API needs explicitly. <a href="../../nestjs/middleware/">Chapter 15</a> owns the Nest adapter-specific CORS setup; the <a href="https://docs.nestjs.com/security/cors">official CORS guide</a> documents exact options.</p>
 <h2 id="limit-online-abuse">Limit online abuse<a class="headerlink" href="#limit-online-abuse" title="Permanent link">&para;</a></h2>
 <p>A <strong>rate limit</strong> bounds how many operations a caller can make in a time window. It can reduce password guessing, reset-email flooding, scraping and accidental overload. It does not replace authentication or eliminate distributed denial-of-service attacks.</p>
 <p>Nest's <code>@nestjs/throttler</code> supports named limits, route overrides, skipped routes, custom tracking and storage. Its <code>ttl</code> value is in milliseconds. The default store is in-process memory, which does not coordinate counters across multiple server instances. Use shared storage for a distributed deployment. Behind a proxy, trust only the known proxy addresses; blindly trusting a client-supplied forwarded IP lets an attacker change their own tracker identity.</p>
@@ -3208,7 +3558,7 @@
 </span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13"></a><a href="#__codelineno-1-13"><span class="linenos" data-linenos="13 "></span></a><span class="k">export</span><span class="w"> </span><span class="kd">class</span><span class="w"> </span><span class="nx">AppModule</span><span class="w"> </span><span class="p">{}</span>
 </span></code></pre></div>
 <p><code>ttl</code> is the counting window in milliseconds, and <code>limit</code> is the number of requests allowed in that window. The guard is global because <code>APP_GUARD</code> registers it across the application. To make sign-in stricter, use <code>@Throttle({ default: { limit: 3, ttl: 60_000 } })</code> on the sign-in handler. A route-level override narrows this limit for that endpoint. Import the decorator from <code>@nestjs/throttler</code>.</p>
-<p>For sign-in, consider both an IP-based limit and an account-based limit. An IP-only limit can punish people who share a network, while an account-only limit can let an attacker lock out a target. Avoid permanent account lockout triggered by unauthenticated requests because it can be used as a denial-of-service attack. Chapter 25 shows where login limits attach; the exact configuration and proxy tracker behavior are in the <a href="https://docs.nestjs.com/security/rate-limiting">Nest rate-limiting guide</a>.</p>
+<p>For sign-in, consider both an IP-based limit and an account-based limit. An IP-only limit can punish people who share a network, while an account-only limit can let an attacker lock out a target. Avoid permanent account lockout triggered by unauthenticated requests because it can be used as a denial-of-service attack. <a href="../nestjs-authentication/">Chapter 25</a> shows where login limits attach; the exact configuration and proxy tracker behavior are in the <a href="https://docs.nestjs.com/security/rate-limiting">Nest rate-limiting guide</a>.</p>
 <h2 id="prevent-injection-and-unsafe-output">Prevent injection and unsafe output<a class="headerlink" href="#prevent-injection-and-unsafe-output" title="Permanent link">&para;</a></h2>
 <p><strong>Injection</strong> happens when data is treated as executable instructions. A SQL query assembled by concatenating a search term can let input alter the query:</p>
 <div class="language-ts highlight"><span class="filename">src/reports/reports.repository.ts (unsafe, do not copy)</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><a href="#__codelineno-2-1"><span class="linenos" data-linenos="1 "></span></a><span class="kd">const</span><span class="w"> </span><span class="nx">rows</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="nx">db</span><span class="p">.</span><span class="nx">query</span><span class="p">(</span>
@@ -3244,16 +3594,221 @@ query safety.</p>
 </span></code></pre></div>
 <p>The check runs before the request and again after any redirect. Blocking only a private IP string is
 not enough, because a host name can resolve to a different address later.</p>
-<p>For uploads, treat file names, extensions and <code>Content-Type</code> as untrusted claims. Enforce size limits, inspect content with an appropriate method, generate storage names, store outside executable web roots and serve with safe content headers. Full upload and object-storage guidance belongs to Chapter 36.</p>
+<p>For uploads, treat file names, extensions and <code>Content-Type</code> as untrusted claims. Enforce size limits, inspect content with an appropriate method, generate storage names, store outside executable web roots and serve with safe content headers. Full upload and object-storage guidance belongs to <a href="../../realtime/file-uploads/">Chapter 36</a>.</p>
 <h2 id="use-cryptography-and-secrets-for-the-right-job">Use cryptography and secrets for the right job<a class="headerlink" href="#use-cryptography-and-secrets-for-the-right-job" title="Permanent link">&para;</a></h2>
 <p>A password is hashed because the application should not recover it. A session or reset token is generated with a cryptographically secure random generator. A TOTP seed is encrypted because the server must read it to verify a code. These are different jobs.</p>
 <p>Keep signing keys, database credentials, mail credentials and encryption keys out of source control and logs. Give each environment and service only the secrets it needs. Keep encryption keys separate from the data they protect.</p>
-<p>Plan how to rotate or revoke a compromised key before an incident happens. Environment variables are a common development interface, not automatically a complete production secret-management system. Chapter 28 owns configuration and secrets; consult the <a href="https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html">OWASP Secrets Management Cheat Sheet</a>.</p>
-<p>Use HTTPS for production API endpoints. Security headers such as HSTS and content security policy can reduce browser risk, but their configuration belongs with the adapter and deployment layers. Nest's current <code>app.useSecurityHeaders()</code> is introduced in Chapter 15. Do not copy a policy without understanding which web pages and clients it affects.</p>
+<p>Plan how to rotate or revoke a compromised key before an incident happens. Environment variables are a common development interface, not automatically a complete production secret-management system. <a href="../../infrastructure/configuration/">Chapter 28</a> owns configuration and secrets; consult the <a href="https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html">OWASP Secrets Management Cheat Sheet</a>.</p>
+<p>Use HTTPS for production API endpoints. Security headers such as HSTS and content security policy can reduce browser risk, but their configuration belongs with the adapter and deployment layers. Nest's current <code>app.useSecurityHeaders()</code> is introduced in <a href="../../nestjs/middleware/">Chapter 15</a>. Do not copy a policy without understanding which web pages and clients it affects.</p>
+<h2 id="rotate-secrets-without-downtime">Rotate secrets without downtime<a class="headerlink" href="#rotate-secrets-without-downtime" title="Permanent link">&para;</a></h2>
+<p><strong>Secret rotation</strong> is replacing a credential with a new one and retiring the old one. You rotate because a
+value leaked, because a person left, or because a policy says so. Rotation is a procedure, not a click, and
+it must be rehearsed before an incident.</p>
+<p>A signing key that signs tokens is the hardest case, because tokens already issued with the old key must
+keep working until they expire. Accept both keys for that window.</p>
+<div class="language-ts highlight"><span class="filename">src/config/jwt.config.ts (excerpt)</span><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1"></a><a href="#__codelineno-5-1"><span class="linenos" data-linenos="1 "></span></a><span class="k">export</span><span class="w"> </span><span class="kd">const</span><span class="w"> </span><span class="nx">jwtKeys</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2"></a><a href="#__codelineno-5-2"><span class="linenos" data-linenos="2 "></span></a><span class="w">  </span><span class="nx">current</span><span class="o">:</span><span class="w"> </span><span class="kt">process.env.JWT_KEY_CURRENT</span><span class="o">!</span><span class="p">,</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3"></a><a href="#__codelineno-5-3"><span class="linenos" data-linenos="3 "></span></a><span class="w">  </span><span class="nx">previous</span><span class="o">:</span><span class="w"> </span><span class="kt">process.env.JWT_KEY_PREVIOUS</span><span class="p">,</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4"></a><a href="#__codelineno-5-4"><span class="linenos" data-linenos="4 "></span></a><span class="p">};</span>
+</span></code></pre></div>
+<div class="language-ts highlight"><span class="filename">src/auth/token.service.ts (excerpt)</span><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1"></a><a href="#__codelineno-6-1"><span class="linenos" data-linenos="1 "></span></a><span class="nx">verify</span><span class="p">(</span><span class="nx">token</span><span class="o">:</span><span class="w"> </span><span class="kt">string</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2"></a><a href="#__codelineno-6-2"><span class="linenos" data-linenos="2 "></span></a><span class="w">  </span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3"></a><a href="#__codelineno-6-3"><span class="linenos" data-linenos="3 "></span></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="nx">jwt</span><span class="p">.</span><span class="nx">verify</span><span class="p">(</span><span class="nx">token</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">key</span><span class="o">:</span><span class="w"> </span><span class="kt">jwtKeys.current</span><span class="w"> </span><span class="p">});</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4"></a><a href="#__codelineno-6-4"><span class="linenos" data-linenos="4 "></span></a><span class="w">  </span><span class="p">}</span><span class="w"> </span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="nx">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5"></a><a href="#__codelineno-6-5"><span class="linenos" data-linenos="5 "></span></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="nx">jwtKeys</span><span class="p">.</span><span class="nx">previous</span><span class="p">)</span><span class="w"> </span><span class="k">throw</span><span class="w"> </span><span class="nx">error</span><span class="p">;</span>
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6"></a><a href="#__codelineno-6-6"><span class="linenos" data-linenos="6 "></span></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="nx">jwt</span><span class="p">.</span><span class="nx">verify</span><span class="p">(</span><span class="nx">token</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">key</span><span class="o">:</span><span class="w"> </span><span class="kt">jwtKeys.previous</span><span class="w"> </span><span class="p">});</span>
+</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7"></a><a href="#__codelineno-6-7"><span class="linenos" data-linenos="7 "></span></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8"></a><a href="#__codelineno-6-8"><span class="linenos" data-linenos="8 "></span></a><span class="p">}</span>
+</span></code></pre></div>
+<p>The order matters. Sign with the current key only, verify with the current key first, then the previous
+one. After the longest token lifetime has passed, remove the previous key.</p>
+<p>A database password is easier because connections can be recreated:</p>
+<ol>
+<li>Create a second database user with the same permissions.</li>
+<li>Deploy the new password to the application.</li>
+<li>Confirm the old user has no active connections.</li>
+<li>Remove the old user.</li>
+</ol>
+<p>A leaked secret is not a rotation; it is an incident. Rotate immediately, then read the access logs for the
+period the secret was exposed. Deleting the old value from the environment does not remove it from shell
+history, CI logs, crash dumps or a container image layer.</p>
+<h2 id="check-the-software-supply-chain">Check the software supply chain<a class="headerlink" href="#check-the-software-supply-chain" title="Permanent link">&para;</a></h2>
+<p>The <strong>software supply chain</strong> is everything between the source you wrote and the process that runs in
+production: the packages you install, the packages those packages install, the registry that serves them,
+the lockfile that pins them, the build image, and the container image you deploy. An attacker does not need
+to break your code if they can publish a malicious version of something your code imports.</p>
+<p>Four checks cover most of the risk.</p>
+<h3 id="1-commit-the-lockfile-and-install-from-it">1. Commit the lockfile and install from it<a class="headerlink" href="#1-commit-the-lockfile-and-install-from-it" title="Permanent link">&para;</a></h3>
+<p><code>package-lock.json</code> records the exact version and integrity hash of every installed package. <code>npm install</code>
+may update it; <code>npm ci</code> installs exactly what it records and fails if the two disagree, which is what CI
+should run.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1"></a><a href="#__codelineno-7-1"><span class="linenos" data-linenos="1 "></span></a>npm<span class="w"> </span>ci
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1"></a><a href="#__codelineno-8-1"><span class="linenos" data-linenos="1 "></span></a>added 412 packages, and audited 413 packages in 4s
+</span></code></pre></div>
+<p>A lockfile is only useful if it is reviewed. A pull request that changes hundreds of resolved versions is
+a supply-chain change, not a formatting change.</p>
+<h3 id="2-audit-production-dependencies-in-ci">2. Audit production dependencies in CI<a class="headerlink" href="#2-audit-production-dependencies-in-ci" title="Permanent link">&para;</a></h3>
+<p><code>npm audit</code> compares installed versions against a vulnerability database and reports advisories.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1"></a><a href="#__codelineno-9-1"><span class="linenos" data-linenos="1 "></span></a>npm<span class="w"> </span>audit<span class="w"> </span>--omit<span class="o">=</span>dev<span class="w"> </span>--audit-level<span class="o">=</span>high
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1"></a><a href="#__codelineno-10-1"><span class="linenos" data-linenos="1 "></span></a>found 0 vulnerabilities
+</span></code></pre></div>
+<p><code>--omit=dev</code> skips test and build tools, which do not ship. <code>--audit-level=high</code> makes the command exit
+non-zero only for high and critical findings, so a low-severity advisory in a transitive package does not
+block every build. That is a policy choice; some teams fail on moderate too.</p>
+<p>An audit finding is a prompt to investigate, not proof of exploitability. Read the advisory, check whether
+the vulnerable function is reachable from your code, and upgrade when a fixed version exists. Do not add a
+blanket <code>npm audit fix --force</code>, which can move a major version and break the build.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1"></a><a href="#__codelineno-11-1"><span class="linenos" data-linenos="1 "></span></a>npm<span class="w"> </span>audit<span class="w"> </span>signatures
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1"></a><a href="#__codelineno-12-1"><span class="linenos" data-linenos="1 "></span></a>verified 412 packages with 1 attestation
+</span></code></pre></div>
+<p><code>npm audit signatures</code> checks that downloaded packages match the registry's published signatures and
+provenance where available. It complements the integrity hashes in the lockfile: the hash proves the file
+is what the registry served, the signature ties the registry's claim to the publisher.</p>
+<h3 id="3-let-a-bot-open-the-upgrade-pull-requests">3. Let a bot open the upgrade pull requests<a class="headerlink" href="#3-let-a-bot-open-the-upgrade-pull-requests" title="Permanent link">&para;</a></h3>
+<p>A dependency you never update is a vulnerability you never fix. A tool such as Dependabot or Renovate
+opens a pull request when a new version exists. Group patch updates, keep major updates separate, and let
+the test suite decide.</p>
+<div class="language-yaml highlight"><span class="filename">.github/dependabot.yml</span><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1"></a><a href="#__codelineno-13-1"><span class="linenos" data-linenos=" 1 "></span></a><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">2</span>
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2"></a><a href="#__codelineno-13-2"><span class="linenos" data-linenos=" 2 "></span></a><span class="nt">updates</span><span class="p">:</span>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3"></a><a href="#__codelineno-13-3"><span class="linenos" data-linenos=" 3 "></span></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">package-ecosystem</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">npm</span>
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4"></a><a href="#__codelineno-13-4"><span class="linenos" data-linenos=" 4 "></span></a><span class="w">    </span><span class="nt">directory</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/</span>
+</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5"></a><a href="#__codelineno-13-5"><span class="linenos" data-linenos=" 5 "></span></a><span class="w">    </span><span class="nt">schedule</span><span class="p">:</span>
+</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6"></a><a href="#__codelineno-13-6"><span class="linenos" data-linenos=" 6 "></span></a><span class="w">      </span><span class="nt">interval</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">weekly</span>
+</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7"></a><a href="#__codelineno-13-7"><span class="linenos" data-linenos=" 7 "></span></a><span class="w">    </span><span class="nt">open-pull-requests-limit</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">5</span>
+</span><span id="__span-13-8"><a id="__codelineno-13-8" name="__codelineno-13-8"></a><a href="#__codelineno-13-8"><span class="linenos" data-linenos=" 8 "></span></a><span class="w">    </span><span class="nt">groups</span><span class="p">:</span>
+</span><span id="__span-13-9"><a id="__codelineno-13-9" name="__codelineno-13-9"></a><a href="#__codelineno-13-9"><span class="linenos" data-linenos=" 9 "></span></a><span class="w">      </span><span class="nt">patch-updates</span><span class="p">:</span>
+</span><span id="__span-13-10"><a id="__codelineno-13-10" name="__codelineno-13-10"></a><a href="#__codelineno-13-10"><span class="linenos" data-linenos="10 "></span></a><span class="w">        </span><span class="nt">update-types</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">&#39;patch&#39;</span><span class="p p-Indicator">]</span>
+</span></code></pre></div>
+<p>A bot does not replace review. It moves the decision from "someday" to a pull request with a diff.</p>
+<h3 id="4-scan-the-image-you-deploy">4. Scan the image you deploy<a class="headerlink" href="#4-scan-the-image-you-deploy" title="Permanent link">&para;</a></h3>
+<p>The application image contains the operating system packages and the Node runtime, which the audit above
+does not see. A scanner reads the image layers and reports known vulnerabilities.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1"></a><a href="#__codelineno-14-1"><span class="linenos" data-linenos="1 "></span></a>docker<span class="w"> </span>build<span class="w"> </span>-t<span class="w"> </span>orders-api:local<span class="w"> </span>.
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2"></a><a href="#__codelineno-14-2"><span class="linenos" data-linenos="2 "></span></a>trivy<span class="w"> </span>image<span class="w"> </span>--severity<span class="w"> </span>HIGH,CRITICAL<span class="w"> </span>--exit-code<span class="w"> </span><span class="m">1</span><span class="w"> </span>orders-api:local
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1"></a><a href="#__codelineno-15-1"><span class="linenos" data-linenos="1 "></span></a>orders-api:local (alpine 3.21.3)
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2"></a><a href="#__codelineno-15-2"><span class="linenos" data-linenos="2 "></span></a>Total: 0 (HIGH: 0, CRITICAL: 0)
+</span></code></pre></div>
+<p>Run the same scan in CI before the image is pushed. Base image choice matters: a slim or distroless image
+has fewer packages, so it usually has fewer findings. Pin the base image by digest if you need the build to
+be reproducible.</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Question it answers</th>
+<th>Runs in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lockfile</td>
+<td>Are we installing the versions we reviewed?</td>
+<td>Every CI run</td>
+</tr>
+<tr>
+<td><code>npm audit</code></td>
+<td>Do our dependencies have known advisories?</td>
+<td>Every CI run, scheduled too</td>
+</tr>
+<tr>
+<td><code>npm audit signatures</code></td>
+<td>Did the registry serve the package the publisher signed?</td>
+<td>Release job</td>
+</tr>
+<tr>
+<td>Dependabot or Renovate</td>
+<td>Are upgrades arriving as reviewable changes?</td>
+<td>Weekly</td>
+</tr>
+<tr>
+<td>Image scan</td>
+<td>Does the runtime image contain known vulnerable packages?</td>
+<td>Build and release</td>
+</tr>
+</tbody>
+</table>
+<p>No single row is enough. A clean audit with an unscanned base image still ships an old OpenSSL. A scanned
+image built from an unlocked dependency tree changes between builds.</p>
+<p>When you add a dependency, ask three questions: does the project need it, is it maintained, and how much
+of the tree does it bring? A small utility that pulls in forty packages is a supply-chain decision, not a
+convenience.</p>
+<h2 id="delete-personal-data">Delete personal data<a class="headerlink" href="#delete-personal-data" title="Permanent link">&para;</a></h2>
+<p><strong>Personal data</strong> is any value that identifies a person or can be linked to one: a name, an email, a phone
+number, an address, an IP address kept for audit, a profile photo. A deletion request asks you to remove it.</p>
+<p>Deletion is harder than <code>DELETE FROM users</code> because the data is in more places than the users table: order
+rows, audit logs, email provider lists, backups, search indexes, analytics, and a support tool someone
+bought last year.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Find it</td>
+<td>Map every store and column that holds the person's data</td>
+</tr>
+<tr>
+<td>Decide</td>
+<td>Delete what has no legal or operational need; anonymise the rest</td>
+</tr>
+<tr>
+<td>Delete</td>
+<td>Remove or replace the values, in one transaction where possible</td>
+</tr>
+<tr>
+<td>Keep the record that matters</td>
+<td>Keep the order total, drop the name and address</td>
+</tr>
+<tr>
+<td>Propagate</td>
+<td>Delete from search, caches, queues, exports and third parties</td>
+</tr>
+<tr>
+<td>Confirm</td>
+<td>Write an audit entry with the request id and the time, not the deleted data</td>
+</tr>
+<tr>
+<td>Answer</td>
+<td>Tell the person what was deleted and what was kept, and why</td>
+</tr>
+</tbody>
+</table>
+<p>The usual compromise is <strong>anonymisation</strong>: replace the name with <code>deleted-user-8412</code> and keep the financial
+record. An invoice may need to exist for tax reasons; it does not need the customer's email in a column the
+support team can read.</p>
+<div class="language-ts highlight"><span class="filename">src/users/delete-user.service.ts (excerpt)</span><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1"></a><a href="#__codelineno-16-1"><span class="linenos" data-linenos=" 1 "></span></a><span class="k">await</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="nx">prisma</span><span class="p">.</span><span class="nx">$transaction</span><span class="p">(</span><span class="k">async</span><span class="w"> </span><span class="p">(</span><span class="nx">tx</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2"></a><a href="#__codelineno-16-2"><span class="linenos" data-linenos=" 2 "></span></a><span class="w">  </span><span class="k">await</span><span class="w"> </span><span class="nx">tx</span><span class="p">.</span><span class="nx">order</span><span class="p">.</span><span class="nx">updateMany</span><span class="p">({</span>
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3"></a><a href="#__codelineno-16-3"><span class="linenos" data-linenos=" 3 "></span></a><span class="w">    </span><span class="nx">where</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">customerId</span><span class="o">:</span><span class="w"> </span><span class="kt">userId</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4"></a><a href="#__codelineno-16-4"><span class="linenos" data-linenos=" 4 "></span></a><span class="w">    </span><span class="nx">data</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">shippingName</span><span class="o">:</span><span class="w"> </span><span class="kt">null</span><span class="p">,</span><span class="w"> </span><span class="nx">shippingAddress</span><span class="o">:</span><span class="w"> </span><span class="kt">null</span><span class="p">,</span><span class="w"> </span><span class="nx">contactEmail</span><span class="o">:</span><span class="w"> </span><span class="kt">null</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5"></a><a href="#__codelineno-16-5"><span class="linenos" data-linenos=" 5 "></span></a><span class="w">  </span><span class="p">});</span>
+</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6"></a><a href="#__codelineno-16-6"><span class="linenos" data-linenos=" 6 "></span></a>
+</span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7"></a><a href="#__codelineno-16-7"><span class="linenos" data-linenos=" 7 "></span></a><span class="w">  </span><span class="k">await</span><span class="w"> </span><span class="nx">tx</span><span class="p">.</span><span class="nx">user</span><span class="p">.</span><span class="nx">update</span><span class="p">({</span>
+</span><span id="__span-16-8"><a id="__codelineno-16-8" name="__codelineno-16-8"></a><a href="#__codelineno-16-8"><span class="linenos" data-linenos=" 8 "></span></a><span class="w">    </span><span class="nx">where</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">id</span><span class="o">:</span><span class="w"> </span><span class="kt">userId</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-16-9"><a id="__codelineno-16-9" name="__codelineno-16-9"></a><a href="#__codelineno-16-9"><span class="linenos" data-linenos=" 9 "></span></a><span class="w">    </span><span class="nx">data</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-16-10"><a id="__codelineno-16-10" name="__codelineno-16-10"></a><a href="#__codelineno-16-10"><span class="linenos" data-linenos="10 "></span></a><span class="w">      </span><span class="nx">email</span><span class="o">:</span><span class="w"> </span><span class="sb">`deleted-</span><span class="si">${</span><span class="nx">userId</span><span class="si">}</span><span class="sb">@invalid.example`</span><span class="p">,</span>
+</span><span id="__span-16-11"><a id="__codelineno-16-11" name="__codelineno-16-11"></a><a href="#__codelineno-16-11"><span class="linenos" data-linenos="11 "></span></a><span class="w">      </span><span class="nx">passwordHash</span><span class="o">:</span><span class="w"> </span><span class="kt">null</span><span class="p">,</span>
+</span><span id="__span-16-12"><a id="__codelineno-16-12" name="__codelineno-16-12"></a><a href="#__codelineno-16-12"><span class="linenos" data-linenos="12 "></span></a><span class="w">      </span><span class="nx">deletedAt</span><span class="o">:</span><span class="w"> </span><span class="kt">new</span><span class="w"> </span><span class="nb">Date</span><span class="p">(),</span>
+</span><span id="__span-16-13"><a id="__codelineno-16-13" name="__codelineno-16-13"></a><a href="#__codelineno-16-13"><span class="linenos" data-linenos="13 "></span></a><span class="w">    </span><span class="p">},</span>
+</span><span id="__span-16-14"><a id="__codelineno-16-14" name="__codelineno-16-14"></a><a href="#__codelineno-16-14"><span class="linenos" data-linenos="14 "></span></a><span class="w">  </span><span class="p">});</span>
+</span><span id="__span-16-15"><a id="__codelineno-16-15" name="__codelineno-16-15"></a><a href="#__codelineno-16-15"><span class="linenos" data-linenos="15 "></span></a><span class="p">});</span>
+</span></code></pre></div>
+<p>Three parts are easy to forget. A queue may still hold a job with the old email, so delete or redact the job
+payload, not only the row. A backup will still contain the data until it expires, so the retention policy is
+part of the promise you make. A log line may contain the email, and logs are often the longest-lived copy.</p>
+<p>Deletion is not the same as a soft delete flag. If <code>deletedAt</code> is set but the email is still there, the data
+was not deleted. Decide which columns are actually erased, and test that a deleted user cannot sign in,
+receive mail or appear in a search result.</p>
 <h2 id="fail-safely-and-avoid-leaking-details">Fail safely and avoid leaking details<a class="headerlink" href="#fail-safely-and-avoid-leaking-details" title="Permanent link">&para;</a></h2>
 <p>A failed authorization check must deny the operation. A timeout in a permission service must not fall back to "allow". If a database write succeeds but an external side effect fails, use a transaction, idempotency design or recovery workflow appropriate to that operation.</p>
-<p>Return an error a client can act on without exposing stack traces, SQL, secret values, internal host names or policy implementation details. Use stable error shapes and appropriate HTTP statuses. Chapter 14 owns Nest exceptions and filters.</p>
-<p>Avoid placing passwords, session cookies, access tokens, refresh tokens, reset URLs, encryption keys or full sensitive bodies in logs. Record the event type, account ID where appropriate, outcome, time, request correlation ID and safe source metadata. Escape or structure untrusted log fields so newline characters cannot forge extra log lines. Restrict log access and retention. Chapter 49 owns logging, metrics and tracing.</p>
+<p>Return an error a client can act on without exposing stack traces, SQL, secret values, internal host names or policy implementation details. Use stable error shapes and appropriate HTTP statuses. <a href="../../nestjs/error-handling/">Chapter 14</a> owns Nest exceptions and filters.</p>
+<p>Avoid placing passwords, session cookies, access tokens, refresh tokens, reset URLs, encryption keys or full sensitive bodies in logs. Record the event type, account ID where appropriate, outcome, time, request correlation ID and safe source metadata. Escape or structure untrusted log fields so newline characters cannot forge extra log lines. Restrict log access and retention. <a href="../../advanced/observability/">Chapter 49</a> owns logging, metrics and tracing.</p>
 <h2 id="security-testing-checklist">Security testing checklist<a class="headerlink" href="#security-testing-checklist" title="Permanent link">&para;</a></h2>
 <p>Security tests should prove that bad requests and hostile sequences fail safely, not only that a happy path returns <code>200</code>.</p>
 <h3 id="request-and-data-tests">Request and data tests<a class="headerlink" href="#request-and-data-tests" title="Permanent link">&para;</a></h3>
@@ -3295,6 +3850,68 @@ not enough, because a host name can resolve to a different address later.</p>
 <li>Dependencies are locked and reviewed, and CI checks run before release.</li>
 <li>Backups, security incident response and recovery of lost MFA devices are documented.</li>
 </ul>
+<h2 id="common-mistakes">Common mistakes<a class="headerlink" href="#common-mistakes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Mistake</th>
+<th>What happens</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A guard that checks a role but not the record</td>
+<td>One user reads another user's data</td>
+<td>Check ownership after loading the row</td>
+</tr>
+<tr>
+<td>Validation treated as authorization</td>
+<td>A valid id still reaches a forbidden record</td>
+<td>Authorize the action separately</td>
+</tr>
+<tr>
+<td>CORS used as an API firewall</td>
+<td>Any non-browser client ignores it</td>
+<td>Authenticate every route</td>
+</tr>
+<tr>
+<td><code>trust proxy</code> set to <code>true</code></td>
+<td>Clients forge their address and bypass IP limits</td>
+<td>Set the exact proxy count</td>
+</tr>
+<tr>
+<td>Sessions kept in process memory</td>
+<td>A restart or a second replica loses the login</td>
+<td>Use a shared session store</td>
+</tr>
+<tr>
+<td>A permissive redirect allowlist</td>
+<td>The API becomes an open redirect</td>
+<td>List exact hosts and schemes</td>
+</tr>
+<tr>
+<td>Errors that include SQL or stack traces</td>
+<td>Internal structure reaches an attacker</td>
+<td>Return a stable, safe error shape</td>
+</tr>
+<tr>
+<td>Secrets in the image or repository</td>
+<td>A registry or Git history leak</td>
+<td>Inject at run time and rotate</td>
+</tr>
+<tr>
+<td>Dependencies installed with <code>npm install</code> in CI</td>
+<td>The tested tree differs from the deployed one</td>
+<td><code>npm ci</code></td>
+</tr>
+<tr>
+<td>A vulnerability scanner with no owner</td>
+<td>Findings pile up and nobody fixes them</td>
+<td>Assign an owner and a deadline</td>
+</tr>
+</tbody>
+</table>
 <h2 id="practice">Practice<a class="headerlink" href="#practice" title="Permanent link">&para;</a></h2>
 <div class="admonition example">
 <p class="admonition-title">Exercise 27.1: Break your own filter</p>
@@ -3323,6 +3940,9 @@ before the line is safe to keep, and rewrite it with only the fields an investig
 <li>Current NestJS offers built-in CSRF protection, while CORS and rate limiting have separate purposes.</li>
 <li>Use parameterized database access, narrow allowlists, safe URL fetching and deliberate upload handling.</li>
 <li>Hash passwords, encrypt values the server must recover, and store secrets separately from protected data.</li>
+<li>Rotate secrets with a plan, accepting the old key only for the token lifetime it must cover.</li>
+<li>Commit the lockfile, audit dependencies, verify signatures and scan the deployed image.</li>
+<li>Deleting personal data means every store, including queues, caches, logs and backups.</li>
 <li>Fail closed, expose safe errors, and never log credentials.</li>
 <li>Test direct API requests, denied records, concurrency, dependency failures and production proxy behavior.</li>
 <li>Use the OWASP Top 10 as an awareness map, not as a claim that every risk is covered.</li>
@@ -3416,21 +4036,9 @@ before the line is safe to keep, and rewrite it with only the fields an investig
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      © 2026 Hamed Okhovvat
+      © 2026 Hamed Okhovvat · MIT licence · Unofficial guide. Not affiliated with the NestJS project.
     </div>
   
-  
-</div>
-      
-        <div class="md-social">
-  
-    
-    
-    
-    
-    <a href="https://github.com/nestjs" target="_blank" rel="noopener" title="NestJS on GitHub" class="md-social__link">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8M97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
-    </a>
   
 </div>
       

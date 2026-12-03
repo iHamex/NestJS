@@ -9,6 +9,22 @@
          <lastmod>2026-12-03</lastmod>
     </url>
     <url>
+         <loc>https://ihamex.github.io/NestJS/capstone/</loc>
+         <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+         <loc>https://ihamex.github.io/NestJS/companion-code/</loc>
+         <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+         <loc>https://ihamex.github.io/NestJS/glossary/</loc>
+         <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+         <loc>https://ihamex.github.io/NestJS/troubleshooting/</loc>
+         <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
          <loc>https://ihamex.github.io/NestJS/advanced/advanced-typescript/</loc>
          <lastmod>2026-12-03</lastmod>
     </url>
@@ -90,6 +106,10 @@
     </url>
     <url>
          <loc>https://ihamex.github.io/NestJS/getting-started/introduction/</loc>
+         <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+         <loc>https://ihamex.github.io/NestJS/infrastructure/background-jobs/</loc>
          <lastmod>2026-12-03</lastmod>
     </url>
     <url>
